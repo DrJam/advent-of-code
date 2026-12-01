@@ -1,7 +1,7 @@
-import day6 from "./day6/run.js";
+import day8 from "./day8/run.js";
 
 function run() {
-  day6.execute();
+  day8.execute();
 }
 
 export { run };

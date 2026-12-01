@@ -8,4 +8,5 @@ import * as aoc2025 from './2025/2025.js'
 // aoc2022.run()
 // aoc2023.run()
 // aoc2024.run()
-aoc2025.run()
+// aoc2025.run()
+aoc2026.run()
